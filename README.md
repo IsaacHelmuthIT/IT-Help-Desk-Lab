@@ -1,16 +1,19 @@
 # IT Help Desk Lab
 
-Hands-on IT help desk training covering hardware diagnostics, Windows administration, network troubleshooting, PowerShell, ticket management and technical documentation.
+I earned CompTIA A+ in 2025. This portfolio shows how I check a reported problem, protect user files and document the outcome.
 
-This is a personal information technology (IT) practice lab. Exercises are listed separately from verified results. Setup and starter materials were prepared with ChatGPT.
+## Support cases
 
-## Start here
+| Case | What I did | Outcome |
+| --- | --- | --- |
+| [Windows disk space](04-Tickets/001-disk-space.md) | Checked my own computer with File Explorer and PowerShell after a report of zero free space. | Both readings showed about 64% free. No cleanup was needed. |
+| [OneDrive support simulation](04-Tickets/002-onedrive.md) | Documented a workaround, escalation and customer follow-up in Jira Service Management. | Closed the practice ticket after simulated confirmation of remote access. |
 
-1. Open [Ticket 001](04-Tickets/001-disk-space.md). Read the report before running commands.
-2. Check the drive in File Explorer, then use the [PowerShell guide](05-PowerShell/disk-space.md).
-3. Record the readings and explain the outcome in everyday language. Use the [progress tracker](Progress.md) to record what you actually verified.
+I performed the Windows checks and worked through the Jira ticket myself. The OneDrive customer and administrator actions were simulated. ChatGPT assisted with lab setup and documentation.
 
-## Lab directory
+## Training materials
+
+The folders below include practice exercises. See the [progress tracker](Progress.md) for completed checks.
 
 | Folder | What to practice |
 | --- | --- |
