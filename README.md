@@ -6,8 +6,9 @@ I earned CompTIA A+ in 2025. This portfolio shows how I check a reported problem
 
 | Case | What I did | Outcome |
 | --- | --- | --- |
-| [Windows disk space](04-Tickets/001-disk-space.md) | Checked my own computer with File Explorer and PowerShell after a report of zero free space. | Both readings showed about 64% free. No cleanup was needed. |
+| [Windows disk space](04-Tickets/001-disk-space.md) | Checked my own computer with File Explorer and PowerShell after a report of zero free space. | Both readings showed about 64% free. Closed IHDL-1 without deleting files. |
 | [OneDrive support simulation](04-Tickets/002-onedrive.md) | Documented a workaround, escalation and customer follow-up in Jira Service Management. | Closed the practice ticket after simulated confirmation of remote access. |
+| [Windows performance investigation](01-Hardware/003-windows-performance.md) | Reviewed hardware, device errors, processor load, memory, disk activity and startup apps on my mini PC. | Collected a baseline for a simulated slowdown. The readings did not justify an upgrade. |
 
 I performed the Windows checks and worked through the Jira ticket myself. The OneDrive customer and administrator actions were simulated. ChatGPT assisted with lab setup and documentation.
 
