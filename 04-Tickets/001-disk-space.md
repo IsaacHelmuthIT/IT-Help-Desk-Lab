@@ -1,40 +1,35 @@
-# Ticket 001 | Does C: have free space?
+# Ticket 001 | Checking a zero free space report on Windows
 
-**Status:** Open. Waiting for learner verification.  
-**Environment:** Personal Windows mini PC.  
-**Impact:** No storage failure reported. A diagnostic result needs checking.
+**Hands-on home lab | December 29, 2026 | Windows PowerShell 5.1**
 
-## Report
+I checked the C: drive on my Windows mini PC after an earlier diagnostic calculation reported zero free space. No storage failure had been reported. I wanted to verify the reading before recommending any cleanup.
 
-An earlier assistant-run PowerShell calculation displayed zero free space. The raw Free and Used fields were blank in that session. A separate DriveInfo check reported about 302 gibibytes (GiB) available out of 476 GiB. These are earlier observations. Current values can change.
+## Checks I performed
 
-## First action
+1. In File Explorer, I opened This PC and checked the Windows (C:) drive.
+2. I ran the following read-only command to see the values in bytes before doing any calculations.
 
-Press Windows + E. Choose **This PC** and locate **(C:)**. Write down the free and total space before opening PowerShell.
+```powershell
+Get-PSDrive -Name C | Select-Object Name, Used, Free
+```
 
-## Verification
+| Local time | Source | Free space | Total capacity |
+| --- | --- | --- | --- |
+| 10:06 PM | File Explorer | 305 GB | 475 GB |
+| 10:29 PM | PowerShell | 328,291,876,864 bytes | 510,938,927,104 bytes |
 
-Use the [PowerShell guide](../05-PowerShell/disk-space.md). Record your own readings below.
+PowerShell reported 182,647,050,240 bytes used. I added the used and free values to calculate total capacity. The readings above were transcribed from my screenshots.
 
-| Source | Time | Free | Total | Notes |
-| --- | --- | --- | --- | --- |
-| File Explorer | Pending | Pending | Pending | |
-| PowerShell DriveInfo | Pending | Pending | Pending | |
-| PowerShell Get-PSDrive | Pending | Pending | Optional | Record whether Free was blank |
+## Comparing the results
+
+Dividing the byte counts by 1,073,741,824 gives 305.75 gibibytes (GiB) free out of 475.85 GiB. File Explorer labels its whole-number display GB. Both checks showed about 64% free. A later live check returned 305.72 GiB.
 
 ## Decision
 
-- If both current checks show similar positive values, report that the drive has free space. Small differences can occur as Windows writes files.
-- If both show zero or nearly zero, record the actual amounts and flag low space. Do not delete files.
-- If values are missing or disagree substantially, verify the drive letter and units. Keep the ticket open while investigating.
+The drive had ample free space. I found no reason to delete files or change settings. The original calculation treated a missing reading as zero. I could not reproduce the blank reading, so its cause remains unknown.
 
-The earlier calculation treated missing data as zero. Why the field was missing is still unknown. Do not claim a repair if none was needed.
+## Draft user update
 
-## Closeout
+I checked your C: drive in Windows and PowerShell. Both show about 305 GB available. No cleanup is needed based on these readings.
 
-- Finding and supporting readings: Pending
-- Action taken: Pending
-- Plain-language update for the user: Pending
-- Date and status: Open
-
-Close only after documenting the evidence and explaining the result.
+[PowerShell reference](../05-PowerShell/disk-space.md) | [Progress tracker](../Progress.md)
