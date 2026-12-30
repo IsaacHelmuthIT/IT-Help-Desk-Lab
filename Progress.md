@@ -16,3 +16,4 @@ A project is complete when the learner can repeat the check, explain the result 
 | Date | Action | Outcome | Evidence |
 | --- | --- | --- | --- |
 | 2026-12-28 | Prepared lab structure | Ticket 001 open, learner verification pending | [Ticket](04-Tickets/001-disk-space.md) |
+| 2026-12-29 | Practiced OneDrive troubleshooting and escalation in Jira | Recorded Fixed and verified simulated remote access. Live Microsoft 365 practice remains planned. | [Ticket 002](04-Tickets/002-onedrive.md) |
