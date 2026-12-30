@@ -4,7 +4,7 @@ A project is complete when the learner can repeat the check, explain the result 
 
 | Project | Status | Next action | Evidence required |
 | --- | --- | --- | --- |
-| Help desk | In progress | Record [Ticket 001](04-Tickets/001-disk-space.md) findings in Jira | Compare readings and explain the missing value |
+| Help desk | In progress | Add the [Ticket 001](04-Tickets/001-disk-space.md) verification note in Jira | Distinguish the simulated input from the live measurements |
 | Windows | Planned | Test a file association in a practice profile | Before and after results |
 | Home networking | Planned | Work through the [network case](03-Networking/README.md) | Scope and diagnosis |
 | PowerShell | Basic checks performed | Optional scripting practice | See Ticket 001 for command output |
@@ -18,3 +18,4 @@ A project is complete when the learner can repeat the check, explain the result 
 | 2026-12-28 | Prepared lab structure | Ticket 001 open, learner verification pending | [Ticket](04-Tickets/001-disk-space.md) |
 | 2026-12-29 | Practiced OneDrive troubleshooting and escalation in Jira | Verified remote access in the simulation and closed IHDL-2 in Jira with resolution Fixed. Live Microsoft 365 practice remains planned. | [Ticket 002](04-Tickets/002-onedrive.md) |
 | 2026-12-29 | Checked C: in File Explorer and PowerShell | Both showed about 305 GB free. The earlier blank reading did not recur. | [Ticket 001](04-Tickets/001-disk-space.md) |
+| 2026-12-30 | Documented an assistant-run PowerShell test with a missing value | Calculation returned zero. The original missing reading did not recur on the computer. | [Verification](04-Tickets/001-disk-space.md#why-a-blank-reading-can-appear-as-zero) |
